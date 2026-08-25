@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="baskara.MainPage">
+    <ScrollView>
+        <VerticalStackLayout>
+            <Label Text="Calculadora de formula de bhaskara" FontSize="Large"
+                   HorizontalTextAlignment="Center" Margin="20"/>
+
+            <Label Text="Digite A" 
+                   HorizontalTextAlignment="Center" FontSize="Medium"/>
+            <Entry x:Name="txNumA" Keyboard="Numeric" 
+                   HorizontalOptions="Start" MaxLength="10" 
+                   WidthRequest="100" Placeholder="150,15" Margin="20,20,0,20"/>
+
+            <Label Text="Digite B" 
+                   HorizontalTextAlignment="Center" FontSize="Medium"/>
+            <Entry x:Name="txNumB" Keyboard="Numeric" 
+                   HorizontalOptions="Start" MaxLength="10" 
+                   WidthRequest="100" Placeholder="20" Margin="20,20,0,20"/>
+
+            <Label Text="Digite C" 
+                   HorizontalTextAlignment="Center" FontSize="Medium"/>
+            <Entry x:Name="txNumC" Keyboard="Numeric" 
+                   HorizontalOptions="Start" MaxLength="10" 
+                   WidthRequest="100" Placeholder="150,15" Margin="20,20,0,20"/>
+
+            <Button x:Name="btCalcular" Text="Calcular Raizes" BackgroundColor="Black" 
+                    HorizontalOptions="Center" Margin="10,10,10,10" 
+                    WidthRequest="200" Clicked="btCalcular_Clicked" />
+
+            <Label Text="Valor Delta" FontSize="Large" TextColor="AliceBlue" 
+                   FontAttributes="Bold,Italic" HorizontalOptions="Center" Margin="20"/>
+            <Entry x:Name="txValorDelta" IsEnabled="False" HorizontalOptions="Center" 
+                   Text="" FontSize="Large" BackgroundColor="AliceBlue" 
+                   TextColor="Black" />
+
+            <Label Text="Raiz 1" FontSize="Large" TextColor="AliceBlue" 
+                   FontAttributes="Bold,Italic" HorizontalOptions="Center" Margin="20,10,20,0"/>
+            <Entry x:Name="txRaiz1" IsEnabled="False" HorizontalOptions="Center" 
+                   Text="" FontSize="Large" BackgroundColor="AliceBlue" 
+                   TextColor="Black" />
+
+            <Label Text="Raiz 2" FontSize="Large" TextColor="AliceBlue" 
+                   FontAttributes="Bold,Italic" HorizontalOptions="Center" Margin="20,10,20,0"/>
+            <Entry x:Name="txRaiz2" IsEnabled="False" HorizontalOptions="Center" 
+                   Text="" FontSize="Large" BackgroundColor="AliceBlue" 
+                   TextColor="Black" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
